@@ -1,3 +1,60 @@
+:root {
+  --primary-color: #1992d4;
+  --secondery-color: #f0b429;
+}
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
 body {
-  font-family: "Reboto", sans-serif;
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  grid-template-rows: 1fr 4fr;
+}
+.container nav {
+  grid-row: 1/3;
+  background-color: var(--primary-color);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  padding: 40px;
+}
+.container nav .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+.container nav .logo span {
+  text-transform: uppercase;
+}
+.container nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.container nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: 0.3s;
+}
+.container nav ul li a i {
+  transition: 0.3s;
+  font-size: 1.2rem;
+}
+.container nav ul li a:hover {
+  color: black;
+}
+.container nav ul li a:hover i {
+  margin-right: 10px;
 }
