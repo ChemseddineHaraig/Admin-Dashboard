@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Main Css File -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Font awesome icons library -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Reboto Font from google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Dashboard</title>
+  </head>
+  <body>
+    <div class="container">
+      <nav aria-label="Main">
+        <div class="logo">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          <span>dashboard</span>
+        </div>
+        <ul class="links1">
+          <li>
+            <a href="">
+              <i class="fa-solid fa-house" aria-hidden="true"></i>
+              Home
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              Profile
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <i class="fa-solid fa-message" aria-hidden="true"></i>
+              Messages</a
+            >
+          </li>
+          <li>
+            <a href="">
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              History</a
+            >
+          </li>
+          <li>
+            <a href="">
+              <i class="fa-regular fa-clipboard" aria-hidden="true"></i>
+              Tasks</a
+            >
+          </li>
+          <li>
+            <a href="">
+              <i class="fa-solid fa-users" aria-hidden="true"></i>Commutnites</a
+            >
+          </li>
+        </ul>
+        <ul class="links2">
+          <li>
+            <a href="">
+              <i class="fa-solid fa-gear" aria-hidden="true"></i>Settings</a
+            >
+          </li>
+          <li>
+            <a href=""
+              ><i class="fa-regular fa-circle-question" aria-hidden="true"></i
+              >Support</a
+            >
+          </li>
+          <li>
+            <a href="">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              Privacy</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <header>
+        <div class="first-row">
+          <div class="search-bar">
+            <label for="search">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </label>
+            <input
+              type="search"
+              name=""
+              id="search"
+              aria-label="Search"
+              placeholder="Search"
+            />
+          </div>
+          <div class="profile">
+            <button type="button" aria-label="Notifications">
+              <i class="fa-solid fa-bell" aria-hidden="true"></i>
+            </button>
+            <div class="avatar" aria-hidden="true">CH</div>
+            <span>Haraig Chamseddine</span>
+          </div>
+        </div>
+        <div class="second-row">
+          <div class="welcome-msg">
+            <div class="avatar" aria-hidden="true">CH</div>
+            <div class="text">
+              <p>Hi there.</p>
+              <h1>Chamseddine Haraig (@chamseddine)</h1>
+            </div>
+          </div>
+          <div class="buttons">
+            <button type="button">New</button>
+            <button type="button">Upload</button>
+            <button type="button">Share</button>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section class="projects">
+          <h2>Your Projects</h2>
+          <div class="cards">
+            <!-- NOTE: Each card is a self-contained piece of content, so
+                 <article> describes it better than <div>. -->
+            <!-- NOTE: Icon-only links need a name for screen readers, so
+                 each has aria-label. The project name is included so the
+                 links are not all just "Star", "Star", "Star". -->
+            <article class="card">
+              <h3>Super Cool Project</h3>
+              <p>
+                A simple project demonstrating web development skills using HTML
+                and CSS.
+              </p>
+              <div class="icons">
+                <a href="#" aria-label="Star Super Cool Project"
+                  ><i class="fa-regular fa-star" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="View Super Cool Project"
+                  ><i class="fa-regular fa-eye" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="Share Super Cool Project"
+                  ><i class="fa-solid fa-share-nodes" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3>Less Cool Project</h3>
+              <p>
+                A collection of practice projects created while learning
+                frontend development.
+              </p>
+              <div class="icons">
+                <a href="#" aria-label="Star Less Cool Project"
+                  ><i class="fa-regular fa-star" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="View Less Cool Project"
+                  ><i class="fa-regular fa-eye" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="Share Less Cool Project"
+                  ><i class="fa-solid fa-share-nodes" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3>Impossible App</h3>
+              <p>
+                An ambitious application exploring creative ideas and problem
+                solving.
+              </p>
+              <div class="icons">
+                <a href="#" aria-label="Star Impossible App"
+                  ><i class="fa-regular fa-star" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="View Impossible App"
+                  ><i class="fa-regular fa-eye" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="Share Impossible App"
+                  ><i class="fa-solid fa-share-nodes" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3>Easy Peasy App</h3>
+              <p>
+                A lightweight application with a simple and user-friendly
+                interface.
+              </p>
+              <div class="icons">
+                <a href="#" aria-label="Star Easy Peasy App"
+                  ><i class="fa-regular fa-star" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="View Easy Peasy App"
+                  ><i class="fa-regular fa-eye" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="Share Easy Peasy App"
+                  ><i class="fa-solid fa-share-nodes" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3>Ad Blocker</h3>
+              <p>
+                A concept project focused on creating a cleaner browsing
+                experience.
+              </p>
+              <div class="icons">
+                <a href="#" aria-label="Star Ad Blocker"
+                  ><i class="fa-regular fa-star" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="View Ad Blocker"
+                  ><i class="fa-regular fa-eye" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="Share Ad Blocker"
+                  ><i class="fa-solid fa-share-nodes" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3>Money Maker</h3>
+              <p>
+                A project exploring financial tracking and expense management.
+              </p>
+              <div class="icons">
+                <a href="#" aria-label="Star Money Maker"
+                  ><i class="fa-regular fa-star" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="View Money Maker"
+                  ><i class="fa-regular fa-eye" aria-hidden="true"></i
+                ></a>
+                <a href="#" aria-label="Share Money Maker"
+                  ><i class="fa-solid fa-share-nodes" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </section>
+        <aside class="announcements">
+          <h2>Announcements</h2>
+          <div class="announcements-cards">
+            <article class="a-card">
+              <h3>Site Maintenance</h3>
+              <p>Regular maintenance and improvements to the dashboard.</p>
+            </article>
+            <article class="a-card">
+              <h3>Community Share Day</h3>
+              <p>Share your latest projects with the community.</p>
+            </article>
+            <article class="a-card">
+              <h3>Updated Privacy Policy</h3>
+              <p>Read the latest privacy and security guidelines.</p>
+            </article>
+          </div>
+        </aside>
+        <aside class="trending">
+          <h2>Trending</h2>
+          <div class="trending-cards">
+            <article class="t-card">
+              <div aria-hidden="true">t</div>
+              <div class="text">
+                <h3>@tegan</h3>
+                <p>World Peace Builder</p>
+              </div>
+            </article>
+            <article class="t-card">
+              <div aria-hidden="true">m</div>
+              <div class="text">
+                <h3>@morgan</h3>
+                <p>Super Cool Project</p>
+              </div>
+            </article>
+            <article class="t-card">
+              <div aria-hidden="true">k</div>
+              <div class="text">
+                <h3>@kendall</h3>
+                <p>Life Changing App</p>
+              </div>
+            </article>
+            <article class="t-card">
+              <div aria-hidden="true">a</div>
+              <div class="text">
+                <h3>@alex</h3>
+                <p>No Traffic Maker</p>
+              </div>
+            </article>
+          </div>
+        </aside>
+      </main>
+    </div>
+  </body>
+</html>
