@@ -11,7 +11,7 @@
 body {
   font-family: "Roboto", sans-serif;
 }
-
+/* Styling the sidebar */
 .container {
   display: grid;
   grid-template-columns: 1fr 5fr;
@@ -57,4 +57,103 @@ body {
 }
 .container nav ul li a:hover i {
   margin-right: 10px;
+}
+/* Styline the header */
+.container header {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 3rem;
+  gap: 2rem;
+}
+.container header .first-row {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: space-between;
+}
+.container header .first-row .search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 60%;
+}
+.container header .first-row .search-bar input {
+  width: 90%;
+  border-radius: 35px;
+  padding: 10px;
+  background-color: #e2e8f0;
+  border: none;
+}
+.container header .first-row .profile {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.container header .first-row .profile button {
+  border: none;
+  background-color: transparent;
+  font-size: 1.3rem;
+}
+.container header .first-row .profile .avatar {
+  width: 40px;
+  height: 40px;
+  background-color: var(--secondery-color);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container header .first-row .profile span {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+.container header .second-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container header .second-row .welcome-msg {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.container header .second-row .welcome-msg .avatar {
+  width: 60px;
+  height: 60px;
+  background-color: var(--secondery-color);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.container header .second-row .welcome-msg h1 {
+  font-size: 1.3rem;
+}
+.container header .second-row .buttons {
+  display: flex;
+  height: fit-content;
+  gap: 20px;
+}
+.container header .second-row .buttons button {
+  padding: 12px 40px;
+  border-radius: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  border: none;
+  background-color: var(--primary-color);
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.container header .second-row .buttons button:hover {
+  background-color: #4338ca;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+.container header .second-row .buttons button:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
 }
